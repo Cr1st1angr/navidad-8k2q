@@ -191,7 +191,7 @@ var DATA = {"event": {"fecha": "Viernes 25 de Diciembre", "hora": "8:00 p. m.", 
         '<div class="reveal" style="margin-top:12px"><button id="show">Ver a quién le toca</button></div>'+
         '<ul id="kids" style="margin-top:12px" hidden>'+f.ninos.map(function(k){return '<li><span>'+esc(k.de)+' le regala a</span><b>'+esc(k.para)+'</b></li>'}).join('')+'</ul></div>';
     }
-    b += '<div'+rc('blk')+'><h3>Juego con premios</h3><p>Cada familia presenta un juego. Los premios van desde $1 en adelante.</p></div>';
+    b += '<div'+rc('blk')+'><h3>Juego con premios</h3><p class="lead">¡Prepárate para jugar y ganar!</p><p>Cada familia presenta un juego para animar la noche, con premios desde $1 para quienes se animen a participar. ¡Piensen algo divertido!</p></div>';
     b += '</div>';
     root.innerHTML = h+b+footer();
     var btn = document.getElementById('show');
